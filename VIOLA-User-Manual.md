@@ -1,0 +1,14 @@
+# VIOLA User Manual
+This a manual guiding you through VIOLA - a tool to visualize activity in multiple 2D layers in an interactive and efficient way. It gives an insight into spatially resolved time series such as simulation results of neural networks with 2D geometry. VIOLA is composed of various types of visualization components, which offer different perspectives on the analysed data. 
+
+## Starting VIOLA
+VIOLA is a web-based visualization tool, which is based solely on JavaScript and HTML 5 technologies. After checking out the code from GitHub, VIOLA can started by open the `index.html` in a WebBrowser. Your find the `index.html` in the top level folder of VIOLA. Google Chrome is the preferred browser for running VIOLA. Testing and adapting of VIOLA to other browsers is subject to future work. Doing so will open VIOLA's setup panel.
+
+### **Quick Guide**
+
+1. Clone VIOLA from GitHub 
+2. Open the `index.html` file in the top level folder in a web browser, preferably _Google Chrome_
+3. The setup panel will show up
+
+## Configuration of VIOLA - The setup panel
+
