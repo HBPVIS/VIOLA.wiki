@@ -12,6 +12,7 @@ VIOLA is a web-based visualization tool, which is based solely on JavaScript and
 
 ## Configuration of VIOLA - The setup panel
 ![Setup Panel](https://github.com/HBPVIS/VIOLA/wiki/setup_panel.png)
+
 The setup panel offers input fields for the specification of meta information regarding the data to be analyzed. The panel separated into four major segments. 
 
 1. Configuration File Selection
