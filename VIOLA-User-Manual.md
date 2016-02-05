@@ -22,3 +22,25 @@ The setup panel offers input fields for the specification of meta information re
 3. **LFP** - Specification of metadata for LFP data
 
 4. **Display** - Configuration options for the visual representation
+
+### **Quick Guide**
+
+TODO Add quick guide here
+
+## Steering of VIOLA - The Menu Bar
+
+## Steering of VIOLA - The Control Bar
+
+## File Loader Panel
+
+# VIOLA's visualization modules
+VIOLA offers various views on layer activity data. This section presents the various visualizations and their configuration options step by step. 
+
+## 2D Panel
+
+## 3D Layer Panel
+
+## 3D Timeline Panel
+
+## Graph Panel
+
