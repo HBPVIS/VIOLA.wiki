@@ -30,17 +30,22 @@ TODO Add quick guide here
 ## Steering of VIOLA - The Menu Bar
 
 ## Steering of VIOLA - The Control Bar
+![Setup Panel](https://github.com/HBPVIS/VIOLA/wiki/control_bar.png)
 
 ## File Loader Panel
+![Setup Panel](https://github.com/HBPVIS/VIOLA/wiki/file_loader_panel.png)
 
 # VIOLA's visualization modules
 VIOLA offers various views on layer activity data. This section presents the various visualizations and their configuration options step by step. 
 
 ## 2D Panel
+![Setup Panel](https://github.com/HBPVIS/VIOLA/wiki/2D_panel.png)
 
 ## 3D Layer Panel
+![Setup Panel](https://github.com/HBPVIS/VIOLA/wiki/3D_layer_panel.png)
 
 ## 3D Timeline Panel
+![Setup Panel](https://github.com/HBPVIS/VIOLA/wiki/3D_timeline_panel.png)
 
 ## Graph Panel
-
+![Setup Panel](https://github.com/HBPVIS/VIOLA/wiki/graph_panel.png)
