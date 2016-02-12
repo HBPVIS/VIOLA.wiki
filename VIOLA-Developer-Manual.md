@@ -1,5 +1,8 @@
 The purpose of this guide is to give a quick idea of the way the program works, and hopefully help if anyone were to work on it.
 
+# Dependencies
+THREE.js - a JavaScript-based library for web-based interactive 3D rendering. More information under on three.js can be found [here](http://threejs.org/). It can be here [downloaded](https://github.com/mrdoob/three.js/archive/master.zip).
+
 # Architecture
 The program consists of various HTML, CSS, and JavaScript files.
 
