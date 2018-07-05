@@ -17,7 +17,7 @@ There is a [Control bar](#control-bar) to steer the tool and
 Upon startup, VIOLA opens the **Setup Page** to configure the visualization for
 a specific data set.
 
-![Setup Panel](https://github.com/HBPVIS/VIOLA/wiki/setup_panel.png)
+![Setup Panel](https://github.com/HBPVIS/VIOLA/blob/wiki-images/setup.png)
 
 The setup panel offers input fields for the specification of meta information
 regarding the data to be analyzed and the initialization of the visualization.  
@@ -38,7 +38,7 @@ to the **Main Page**.
 
 # File upload
 
-![Setup Panel](https://github.com/HBPVIS/VIOLA/wiki/file_loader_panel.png)
+![File upload](https://github.com/HBPVIS/VIOLA/blob/wiki-images/file_upload.png)
 
 Using the **Upload Panel** to the left of the **Main page**, you can upload all
 files for the data to be visualized corresponding to the file names specified in
@@ -52,7 +52,7 @@ at its top right corner.
 
 # Control bar
 
-![Setup Panel](https://github.com/HBPVIS/VIOLA/wiki/control_bar.png)
+![Control bar](https://github.com/HBPVIS/VIOLA/blob/wiki-images/control_bar.png)
 
 You can drag the blue cursor to navigate through time, or use the buttons to
 start (**Play**) or stop (**Pause**) the automatic animation.  
@@ -74,14 +74,14 @@ controls in the respective visualization panels.
 
 ## View 1: 2D spike-count rate
 
-![Setup Panel](https://github.com/HBPVIS/VIOLA/wiki/2D_panel.png)
+![View 1](https://github.com/HBPVIS/VIOLA/blob/wiki-images/V1.png)
 
 The panel displays the number of spikes per second occurring in a spatiotemporal
 bin; one square layer per neuron population.
 
 ## View 2: 3D layered spike-count rate
 
-![Setup Panel](https://github.com/HBPVIS/VIOLA/wiki/3D_layer_panel.png)
+![View 2](https://github.com/HBPVIS/VIOLA/blob/wiki-images/V2.png)
 
 Population layers from view 1 are stacked such that different populations are on
 top of each other.  
@@ -91,7 +91,7 @@ Projections of the spike counts are shown towards the edges.
 
 ## View 3: Scrolling spike-count rate plot
 
-![Setup Panel](https://github.com/HBPVIS/VIOLA/wiki/graph_panel.png)
+![View 3](https://github.com/HBPVIS/VIOLA/blob/wiki-images/V3.png)
 
 The panel shows a time-series representation around the present time step
 (vertical white line).  
@@ -101,7 +101,7 @@ fraction per population of the total of spike count.
 
 ## View 4: Scrolling spike-count rate iso-surface plot
 
-![Setup Panel](https://github.com/HBPVIS/VIOLA/wiki/3D_timeline_panel.png)
+![View 4](https://github.com/HBPVIS/VIOLA/blob/wiki-images/V4.png)
 
 Activate the 3D timeline in the menu bar: 3D View -> Scene -> 3D Timeline.  
 In this timeline representation, spike-count rates are resolved in time and
