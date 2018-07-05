@@ -68,7 +68,9 @@ Pressing the **Reset** button resets the position of the camera in case of the
 We here introduce the visualization concepts with the example of preprocessed
 data.  
 Views 1 and 2 show instantaneous snapshots of data in space, while views 3 and 4
-show time series of data.
+show time series of data.  
+The visualization can be customized with the menu bar and different interactive
+controls in the respective visualization panels.
 
 ## View 1: 2D spike-count rate
 
@@ -101,6 +103,7 @@ fraction per population of the total of spike count.
 
 ![Setup Panel](https://github.com/HBPVIS/VIOLA/wiki/3D_timeline_panel.png)
 
+Activate the 3D timeline in the menu bar: 3D View -> Scene -> 3D Timeline.  
 In this timeline representation, spike-count rates are resolved in time and
 space.  
 The spike count is rendered as closed iso-value surface.  
