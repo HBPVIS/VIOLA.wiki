@@ -1,7 +1,7 @@
-# Welcome to the VIOLA wiki!
+# Welcome to the VIOLA Wiki!
 
-In this wiki you find the documentation of VIOLA, a tool to visualize activity in multiple 2D layers in an interactive and efficient way. It gives an insight into spatially resolved time series such as simulation results of neural networks with 2D geometry. The documentation is comprised of the following pages:
+This Wiki contains documentation of VIOLA that goes beyond the information given in the [README](https://github.com/HBPVIS/VIOLA/blob/master/README.md):
 
-* the [user manual](https://github.com/HBPVIS/VIOLA/wiki/VIOLA-User-Manual)
-* the [developer documentation](https://github.com/HBPVIS/VIOLA/wiki/VIOLA-Developer-Manual)
+* [User Manual](https://github.com/HBPVIS/VIOLA/wiki/VIOLA-User-Manual)
+* [Developer Manual](https://github.com/HBPVIS/VIOLA/wiki/VIOLA-Developer-Manual)
 
