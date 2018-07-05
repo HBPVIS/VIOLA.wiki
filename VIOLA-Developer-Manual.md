@@ -1,45 +1,87 @@
-The purpose of this guide is to give a quick idea of the way the program works, and hopefully help if anyone were to work on it.
+This Developer Manual gives a technical overview of the tool VIOLA and is
+supposed to help anybody who wants to work on it.
 
 # Dependencies
-THREE.js - a JavaScript-based library for web-based interactive 3D rendering. More information under on three.js can be found [here](http://threejs.org/). It can be here [downloaded](https://github.com/mrdoob/three.js/archive/master.zip).
+
+* [three.js](http://threejs.org/): a JavaScript library for web-based
+  interactive 3D rendering.  
+  The source code is available on GitHub and can be downloaded
+  [here](https://github.com/mrdoob/three.js).
+* [chroma.js](http://gka.github.io/chroma.js/): a JavaScript library for color
+  manipulation.  
+  The source code is available on GitHub and can be downloaded
+  [here](https://github.com/gka/chroma.js).
 
 # Architecture
-The program consists of various HTML, CSS, and JavaScript files.
 
-## Index.html
-This is the main file, the one that the user launches in a web browser to start the program. It contains the basic DOM tree, and the calls to the various JavaScript scripts used by the program.
+The tool consists of various HTML, CSS, and JavaScript files.
 
-## JScolor folder
-This folder contains a JavaScript color picker I found on the internet when I searched for an easy way to let the user chose a color. A default “color” type of input is now almost working on every existing web browser, but when I first needed one, it wasn’t perfectly working on every plateform so I had to use JSColor.
+## index.html
 
-## CSS folder
-This folder contains two CSS files. The “visu.css” file is the file that deals with all the styling for almost everything in the program. The “menu.css” file is responsible for dealing with the menu bar.
+The file index.html is the main file of the tool to be opened in a browser
+([Google Chrome](https://www.google.de/chrome) preferred) for starting VIOLA.  
+The file contains the basic DOM tree and calls to the various JavaScript scripts
+used by the program.
 
-## JS folder
-This folder contains all the JavaScript files, and one folders. The “libs” folder contains the THREE.js library, used for the 3D rendering.
+## jscolor folder
+
+The folder contains the [jscolor Color Picker](http://jscolor.com).  
+We use jscolor to be independent of the browser's default color types.
+
+## css folder
+
+The folder contains two CSS files.
+The main style file is visu.css, but the styles for the menu bar are defined in
+menu.css.
+
+## js folder
+
+The folder contains all JavaScript files and the **libs** folder with the
+libraries three.min.js and chroma.min.js.
 
 Here is a quick explanation of all the JavaScript files:
-* Main.js: Contains the core code of the program, and basic functions for the user interface
-* MarchingCubes.js: Contains an implementation of the Marching Cubes in JavaScript used to display the 3D timeline.
-* Visu2D.js: Contains the code related to the 2D panel
-* Visu3D.js: Contains the code related to the 3D panel
-* VisuCorrelation.js: Contains the code related to the cross correlation panel, only available in the Neuron (not Binned) mode of the program.
-* VisuData.js: Contains the code responsible to the import of the data files, and storing the data to make it available for all the representations. It also provides some functions to shape the data.
-* VisuGraph.js: Contains the code of the graph panel.
+* Main.js: core code of the program and basic functions for the
+  user interface
+* MarchingCubes.js: implementation of the Marching Cubes in JavaScript used to
+  display the 3D timeline (view 4)
+* Visu2D.js: code for view 1
+* Visu3D.js: code for views 2 and 4
+* VisuCorrelation.js: code for the cross-correlation panel (under construction)
+* VisuData.js: code for import of data files and for storing the data to make it
+  available to all representations; functions to shape the data
+* VisuGraph.js: code for view3
 
-Except for the Main.js file, the others are organized in a form of a JavaScript class.
+Except for Main.js, all files are organized as JavaScript classes.
 
-## Config.json
-This file is an example configuration file that the user can import during the configuration process in order not to have to setup everything manually.
+# How the program works
 
-## How the programs works
-Launching the program
-The first step is launching the index.html file in a web browser. The page then loads all the JavaScript files and execute their code, however, only the file Main.js contains code that is executed on loading, the other scrip files are called by the code in the index.html and Main.js files. 
+## Starting VIOLA
+Opening index.html in a web browser directly executes Main.js and loads all
+other JavaScript files.
 
 ## Setup
-Once the configuration is validated, the init() function is called. Its role is to setup all the elements needed to run the visualization. It creates the HTML elements in the DOM tree according to the parameters the user specified, creates the listeners and callbacks for importing the data files, creates the objects to handle the different representations and then launches the main rendering loop.
+
+Once the configuration is validated, the init() function is called.
+Its role is to setup all the elements needed to run the visualization.  
+The init() function creates the HTML elements in the DOM tree according to the
+parameters the user specified, creates the listeners and callbacks for importing
+the data files, creates the objects to handle the different representations, and
+then launches the main rendering loop.
 
 ## Main loop
-The main loop is represented by the render() function. Its role is to call the requestAnimationFrame() function with itself as a parameter so that the render() function will be called again the next time the browser is ready to draw a new frame.
-The update() function is used to tell the 3D panel to update its state according to the new states of keys (pressed or not). The purpose of this is to have smooth animation when moving the camera around, while all the others animation only change when the time steps (and thus the data to be displayed) changes.
-If the updated Boolean is set to true, then we draw again all the panels. The updated Boolean is used to know if anything changed that needs the program to draw again. The events setting updated to true can be the following: the camera moved, the time step changed, some parameters where changed (color, size of elements).
+
+The main loop is represented by the render() function. Its role is to call the
+requestAnimationFrame() function with itself as a parameter so that the render()
+function will be called again the next time the browser is ready to draw a new
+frame.  
+The update() function is used to tell the 3D panel (views 2 and 4) to update its
+state according to the new states of keys (pressed or not).
+The purpose of this is to have smooth animation when moving the camera around,
+while all the other animations only change when the time steps (and thus the
+data to be displayed) changes.
+If the updated Boolean is set to true, then we draw again all panels.
+The updated Boolean is used to know if anything changed that needs the program
+to draw again.
+The events setting updated to true can be the following: the camera moved,
+the time step changed, or some parameters where changed (color, size of
+elements).
